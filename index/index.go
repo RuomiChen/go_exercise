@@ -1,8 +1,7 @@
-package main
+package index
 
 import (
 	"fmt"
-	"maps"
 )
 
 func main() {
